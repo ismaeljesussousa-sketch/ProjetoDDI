@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SOC Sentinel — demonstração acadêmica de um centro de operações de segurança cibernética.">
+  <title>SOC Sentinel · Centro de Operações de Segurança</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="a11y-bar" role="toolbar" aria-label="Recursos de acessibilidade">
+    <button id="btn-contrast" aria-pressed="false" title="Inverter cores / alto contraste">◐ Contraste</button>
+    <button id="btn-font-up" title="Aumentar fonte">A+</button>
+    <button id="btn-font-reset" title="Restaurar fonte">A</button>
+    <button id="btn-font-down" title="Diminuir fonte">A-</button>
+  </div>
+
+  <main id="welcome-screen" class="welcome-screen">
+    <header class="welcome-nav">
+      <strong class="brand">◈ SOC SENTINEL</strong>
+      <button id="btn-open-login" class="btn-primary">Acessar plataforma</button>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">CENTRO DE OPERAÇÕES DE SEGURANÇA</span>
+        <h1>Segurança digital.<br><span>Visão em tempo real.</span></h1>
+        <p>O SOC Sentinel é uma demonstração interativa de um Security Operations Center (SOC): um ambiente que reúne informações, acompanha eventos e ajuda equipes a identificar e responder a possíveis ameaças cibernéticas.</p>
+        <div class="hero-actions">
+          <button id="btn-open-login-bottom" class="btn-primary">Explorar o painel</button>
+          <a class="btn-ghost" href="#sobre">Conhecer o projeto ↓</a>
+        </div>
+        <div class="hero-trust"><span>● MONITORAMENTO ILUSTRATIVO</span><span>● PAINEL INTERATIVO</span><span>● PROJETO ACADÊMICO</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Ilustração de monitoramento de segurança">
+        <div class="hero-grid"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="shield-art">⌑<span>SECURE</span></div>
+        <div class="float-card float-one">● FIREWALL <b>ATIVO</b></div>
+        <div class="float-card float-two">THREAT DETECTED <b>ANALISANDO</b></div>
+        <div class="float-card float-three">NETWORK STATUS <b>● ONLINE</b></div>
+      </div>
+    </section>
+
+    <section id="sobre" class="features-section">
+      <div class="section-heading"><span class="eyebrow">ENTENDA O CONCEITO</span><h2>O que acontece dentro de um SOC?</h2><p>Um centro de operações de segurança acompanha diferentes sinais para ajudar a proteger sistemas, redes e informações.</p></div>
+      <div class="feature-grid">
+        <article class="card feature-card"><span class="feature-icon">⌕</span><h3>Monitoramento</h3><p>Acompanha eventos e atividades de uma rede para identificar comportamentos incomuns.</p></article>
+        <article class="card feature-card"><span class="feature-icon">◈</span><h3>Detecção</h3><p>Analisa alertas e classifica possíveis incidentes de acordo com sua prioridade.</p></article>
+        <article class="card feature-card"><span class="feature-icon">✓</span><h3>Resposta</h3><p>Ajuda a equipe responsável a investigar ocorrências e aplicar medidas de proteção.</p></article>
+      </div>
+    </section>
+
+    <section class="carousel-section">
+      <div class="section-heading"><span class="eyebrow">VISÃO GERAL</span><h2>Conheça os módulos</h2><p>Veja alguns dos recursos representados nesta demonstração.</p></div>
+      <div class="carousel"><div class="carousel-track">
+        <article class="slide is-active"><div class="slide-art"><img class="slide-photo" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=85" alt="Sala com equipamentos e visualização de segurança digital" loading="lazy"><span class="photo-tag">SECURITY OPERATIONS</span></div><div class="slide-caption"><span>MÓDULO 01</span><h3>Painel de ameaças</h3><p>Visualize registros simulados, status de alertas e indicadores gerais do ambiente monitorado.</p></div></article>
+        <article class="slide"><div class="slide-art"><img class="slide-photo" src="https://images.unsplash.com/photo-1524666041070-9fc7f9c3f3c4?auto=format&fit=crop&w=1000&q=85" alt="Mapa digital com conexões globais" loading="lazy"><span class="photo-tag">GLOBAL NETWORK</span></div><div class="slide-caption"><span>MÓDULO 02</span><h3>Mapa global</h3><p>Acompanhe uma representação visual de origens de eventos e de um ponto de monitoramento.</p></div></article>
+        <article class="slide"><div class="slide-art"><img class="slide-photo" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85" alt="Monitoramento por câmeras em uma central" loading="lazy"><span class="photo-tag">CAMERA MONITORING</span></div><div class="slide-caption"><span>MÓDULO 03</span><h3>Central de câmeras</h3><p>Explore telas ilustrativas de monitoramento, com identificação e indicação de status.</p></div></article>
+      </div><div class="carousel-controls"><button id="carousel-prev" aria-label="Slide anterior">‹</button><div class="carousel-dots"><button class="carousel-dot active" data-slide="0" aria-label="Ir para slide 1" aria-pressed="true"></button><button class="carousel-dot" data-slide="1" aria-label="Ir para slide 2" aria-pressed="false"></button><button class="carousel-dot" data-slide="2" aria-label="Ir para slide 3" aria-pressed="false"></button></div><button id="carousel-next" aria-label="Próximo slide">›</button></div></div>
+    </section>
+
+    <section class="welcome-cta"><div><span class="eyebrow">PRONTO PARA EXPLORAR?</span><h2>Entre no ambiente de demonstração.</h2><p>Conheça os módulos e veja como um painel de segurança pode organizar informações.</p></div><button class="btn-primary" id="btn-open-login-cta" onclick="document.getElementById('btn-open-login').click()">Acessar agora →</button></section>
+    <footer class="site-footer"><strong class="brand">SOC SENTINEL</strong><p>Projeto acadêmico demonstrativo sobre cibersegurança e monitoramento.</p><small>© 2026 SOC Sentinel · Dados, alertas, mapas e câmeras exibidos são simulados. Este sistema não realiza monitoramento real.</small></footer>
+  </main>
+
+  <main id="login-screen" class="login" hidden>
+    <form id="login-form" class="terminal" autocomplete="off">
+      <h1>SOC Sentinel</h1><p class="muted">sessão de demonstração · acesso ao painel</p>
+      <p class="prompt">&gt; Credenciais demonstrativas: <b>admin</b> / <b>soc@2026</b></p>
+      <label for="user">Usuário ou e-mail</label><input id="user" type="text" placeholder="analista@empresa.com" required>
+      <label for="pass">Senha</label><input id="pass" type="password" placeholder="Digite sua senha" required>
+      <p id="login-msg" class="login-msg" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn-primary">Acessar sistema</button>
+      <p class="form-switch">Ainda não tem conta? <button type="button" class="text-button" id="btn-open-signup">Criar conta</button></p>
+      <button type="button" class="btn-ghost" id="btn-back-welcome">← Voltar ao início</button>
+    </form>
+  </main>
+
+  <main id="signup-screen" class="login" hidden>
+    <form id="signup-form" class="terminal" autocomplete="off">
+      <h1>Criar conta</h1><p class="muted">cadastro local para demonstração</p>
+      <label for="signup-name">Nome</label><input id="signup-name" type="text" placeholder="Seu nome" required>
+      <label for="signup-email">E-mail</label><input id="signup-email" type="email" placeholder="voce@exemplo.com" required>
+      <label for="signup-pass">Senha (mínimo 6 caracteres)</label><input id="signup-pass" type="password" minlength="6" placeholder="Crie uma senha" required>
+      <p id="signup-msg" class="login-msg" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn-primary">Cadastrar</button>
+      <button type="button" class="btn-ghost" id="btn-back-login">Já tenho conta · Entrar</button>
+      <small class="muted">A conta fica disponível somente enquanto esta página permanecer aberta. Não use uma senha pessoal.</small>
+    </form>
+  </main>
+
+  <div id="app" class="app" hidden>
+    <header class="topbar"><strong class="brand">◈ SOC Sentinel</strong><nav class="tabs" role="tablist" aria-label="Seções do painel">
+      <button class="tab active" role="tab" data-tab="threats" aria-selected="true">Ameaças</button><button class="tab" role="tab" data-tab="map" aria-selected="false">Mapa global</button><button class="tab" role="tab" data-tab="cams" aria-selected="false">Câmeras</button><button class="tab" role="tab" data-tab="game" aria-selected="false">Defesa</button>
+    </nav><span id="analyst-greeting" class="analyst-greeting">Analista: Administrador</span><button id="btn-logout" class="btn-ghost">Sair</button></header>
+    <section id="tab-threats" class="panel" role="tabpanel"><div class="panel-heading"><div><span class="eyebrow">CENTRAL DE MONITORAMENTO</span><h1>Visão geral de ameaças</h1><p class="muted">Eventos simulados atualizados automaticamente.</p></div><span class="system-pill">● SISTEMA OPERACIONAL</span></div>
+      <div class="stats"><div class="card"><span class="muted">Invasões bloqueadas</span><b id="stat-blocked" class="big green">0</b><small class="card-foot">Total ilustrativo</small></div><div class="card"><span class="muted">Ataques ativos</span><b id="stat-active" class="big red">0</b><small class="card-foot">Alertas em acompanhamento</small></div><div class="card"><span class="muted">Firewall</span><b class="big green">● Operacional</b><small class="card-foot">Status demonstrativo</small></div></div>
+      <div class="card table-wrap"><table><caption class="muted">Registros de eventos simulados</caption><thead><tr><th>IP de origem</th><th>País</th><th>Evento</th><th>Horário</th><th>Status</th></tr></thead><tbody id="log-body"></tbody></table></div>
+    </section>
+    <section id="tab-map" class="panel" role="tabpanel" hidden><div class="panel-heading"><div><span class="eyebrow">DISTRIBUIÇÃO ILUSTRATIVA</span><h1>Mapa global</h1><p class="muted">Representação visual de eventos e conexões simuladas.</p></div></div><div class="map-toolbar"><div class="map-live"><span class="live-dot"></span><b>REDE GLOBAL</b><small>EVENTOS SIMULADOS AO VIVO</small></div><button id="map-pause" class="btn-ghost" type="button">Pausar animação</button></div><div class="map-layout"><div class="card map-card"><svg id="world-map" viewBox="0 0 1000 500" role="img" aria-label="Mapa-múndi interativo com eventos simulados"></svg><ul class="legend"><li><i class="dot bg-red"></i>Crítico</li><li><i class="dot bg-yellow"></i>Em análise</li><li><i class="dot bg-green"></i>Protegido</li></ul></div><aside class="card map-details"><span class="eyebrow">EVENTO SELECIONADO</span><h2 id="map-detail-title">Central de Brasília</h2><p id="map-detail-text">Selecione um ponto pulsante no mapa para ver os detalhes do evento simulado.</p><div class="map-detail-stats"><div><small>EVENTOS</small><b id="map-event-count">08</b></div><div><small>STATUS</small><b class="green" id="map-event-status">PROTEGIDO</b></div></div><div class="map-feed-title">ÚLTIMAS ATIVIDADES</div><ul id="map-feed" class="map-feed"><li>Conexão monitorada · Brasília</li><li>Verificação de tráfego concluída</li><li>Firewall operacional</li></ul></aside></div></section>
+    <section id="tab-cams" class="panel" role="tabpanel" hidden><div class="panel-heading"><div><span class="eyebrow">MONITORAMENTO VISUAL</span><h1>Câmeras</h1><p class="muted">Cenas vetoriais ilustrativas; não há transmissão real.</p></div><span class="system-pill">● 6 CANAIS DEMONSTRATIVOS</span></div><div class="cam-summary"><div><span class="live-dot"></span><b>MONITORAMENTO ATIVO</b><small> Cenas e alertas inteiramente simulados</small></div><span id="cam-alert-count" class="cam-alert-count">2 ocorrências em análise</span></div><div id="cam-grid" class="cam-grid"></div><div class="card intrusion-panel"><div><span class="eyebrow">CENTRAL DE EVENTOS</span><h2>Tentativas de invasão detectadas</h2><p class="muted">Exemplos fictícios de alertas associados às câmeras.</p></div><div id="intrusion-feed" class="intrusion-feed"></div></div></section>
+    <section id="tab-game" class="panel" role="tabpanel" hidden><div class="panel-heading"><div><span class="eyebrow">TREINAMENTO INTERATIVO</span><h1>Simulação de defesa</h1><p class="muted">Atividade recreativa: selecione os elementos antes que o tempo termine.</p></div></div><div class="card"><div class="game-hud"><span>Pontos: <b id="g-score">0</b></span><span>Recorde: <b id="g-best">0</b></span><div class="bar" aria-label="Integridade do sistema"><div id="g-bar"></div></div><b id="g-integrity">100%</b><button id="g-start" class="btn-primary">Iniciar</button></div><div id="game-area" class="game-area"><p id="g-msg" class="g-msg">Clique nos pacotes vermelhos antes que desapareçam.</p></div></div></section>
+    <footer class="app-footer">SOC Sentinel · Projeto acadêmico demonstrativo. Todos os registros e indicadores são fictícios e não representam ameaças reais.</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
