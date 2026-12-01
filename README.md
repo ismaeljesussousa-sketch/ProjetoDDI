@@ -73,3 +73,4 @@ O SOC Sentinel foi desenvolvido como atividade prática de desenvolvimento web, 
 ---
 
 **SOC Sentinel — Monitoramento, prevenção e conscientização em segurança digital.**
+Acesse aqui: https://ismaeljesussousa-sketch.github.io/ProjetoDDI/
