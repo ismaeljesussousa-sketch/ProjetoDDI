@@ -16,6 +16,12 @@ O objetivo é demonstrar, de forma visual e interativa, como uma equipe de segur
 - Desenvolver uma interface interativa utilizando tecnologias web.
 - Aplicar conhecimentos de HTML, CSS e JavaScript.
 
+## Valor do projeto
+O SOC Sentinel tem como objetivo centralizar informações relacionadas à segurança digital em uma única plataforma, facilitando a visualização de eventos, ameaças e alertas.
+
+## Diferencial 
+Seu diferencial é unir monitoramento visual, mapa global interativo, central de câmeras e um mini game educativo em uma interface intuitiva. Além disso, buscamos incluir recursos de acessibilidade, como ajuste de fonte e contraste
+A proposta é tornar o conceito de um Centro de Operações de Segurança mais acessível, visual e interativo.
 ## 🚀 Funcionalidades
 
 - **Tela inicial:** apresentação do projeto e explicação sobre segurança digital.
